@@ -1,0 +1,9 @@
+venv
+audio_samples
+data
+exportToHTML
+models
+notebooks
+pycharm_jupyter.css
+template.ipynb
+.idea
